@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>유주의 첫 생일에 초대합니다</title>
+<meta name="description" content="2027년 2월 13일 토요일 오후 5시 · 여수 마리나뷔페">
+<meta property="og:type" content="website">
+<meta property="og:title" content="유주의 첫 생일에 초대합니다">
+<meta property="og:description" content="2027년 2월 13일 토요일 오후 5시 · 여수 마리나뷔페">
+<meta property="og:image" content="https://seonji7134-creator.github.io/yuju/images/hero.jpg">
+<meta property="og:url" content="https://seonji7134-creator.github.io/yuju/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --surround: #f4efea;
+  --sheet: #fffdfc;
+  --sheet-soft: #faf6f2;
+  --ink: #2c2520;
+  --ink-sub: #6c6159;
+  --ink-muted: #9b8e84;
+  --accent: #c48b78;
+  --accent-deep: #9e6553;
+  --accent-soft: #f5ebe6;
+  --line: #e8dfd7;
+  --sat: #4d739a;
+  --sun: #be5d56;
+  --shadow: 0 18px 48px rgba(44, 37, 32, 0.08);
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--surround);
+  color: var(--ink);
+  font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  padding: 0 0 calc(28px + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 640px) {
+  body {
+    padding: 36px 16px calc(52px + env(safe-area-inset-bottom));
+  }
+}
+
+.sheet {
+  width: 100%;
+  max-width: 440px;
+  background: var(--sheet);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .sheet {
+    border-radius: 20px;
+  }
+}
+
+section {
+  padding: 54px 28px;
+  text-align: center;
+}
+
+section + section {
+  border-top: 1px solid var(--line);
+}
+
+.sec-title {
+  font-family: "Gowun Batang", Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin: 0 0 20px;
+  color: var(--ink);
+}
+
+.sec-sub {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 0.28em;
+  color: var(--accent-deep);
+  margin: 0 0 6px;
+}
+
+.divider-leaf {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto 24px;
+  color: var(--accent);
+}
+.divider-leaf::before,
+.divider-leaf::after {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--line);
+}
+
+/* 1. Hero */
+.hero {
+  padding: 54px 0 46px;
+  border-top: none;
+}
+
+.hero-eyebrow {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 0.34em;
+  color: var(--ink-muted);
+  margin: 0 0 10px;
+  padding: 0 24px;
+}
+
+.hero-title {
+  font-family: "Gowun Batang", Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin: 0 0 30px;
+  padding: 0 24px;
+}
+
+.hero-photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background: var(--sheet-soft);
+  overflow: hidden;
+  cursor: pointer;
+  padding: 0;
+  border: 0;
+  display: block;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 32%;
+}
+
+.hero-meta {
+  padding: 30px 24px 0;
+}
+
+.hero-parents {
+  font-size: 16px;
+  color: var(--ink);
+  margin: 0 0 14px;
+  letter-spacing: 0.02em;
+}
+
+.hero-parents .role {
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin-right: 4px;
+}
+
+.hero-parents .heart {
+  color: var(--accent);
+  margin: 0 8px;
+  font-size: 14px;
+}
+
+.hero-date {
+  font-family: "Gowun Batang", Georgia, serif;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.hero-place {
+  font-size: 15px;
+  color: var(--ink-sub);
+  margin: 0;
+}
+
+/* 2. Greeting */
+.greeting-text {
+  font-family: "Gowun Batang", Georgia, serif;
+  font-size: 16px;
+  line-height: 2.1;
+  color: var(--ink);
+  margin: 0 auto 30px;
+  max-width: 340px;
+  white-space: pre-line;
+  word-break: keep-all;
+}
+
+.parent-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: var(--sheet-soft);
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.contact-name {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.contact-name span {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  margin-right: 6px;
+  font-weight: 400;
+}
+
+.contact-links {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.contact-tel {
+  color: var(--accent-deep);
+  text-decoration: none;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.family-frame {
+  margin-top: 28px;
+  aspect-ratio: 3 / 4;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--sheet-soft);
+  padding: 0;
+  width: 100%;
+  display: block;
+  cursor: pointer;
+}
+
+.family-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+/* 3. Calendar + D-day */
+.cal-month {
+  font-family: "Cormorant Garamond", "Gowun Batang", Georgia, serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.cal-sub {
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  margin: 0 0 22px;
+}
+
+.cal-grid {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.cal-grid th {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  padding: 8px 0;
+}
+
+.cal-grid th.sun { color: var(--sun); }
+.cal-grid th.sat { color: var(--sat); }
+
+.cal-grid td {
+  height: 40px;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+
+.cal-grid td.sun { color: var(--sun); }
+.cal-grid td.sat { color: var(--sat); }
+
+.cal-grid td.d-day span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fffdfc;
+  font-weight: 600;
+}
+
+.cal-grid td.b-day span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1.5px dashed var(--accent);
+  color: var(--accent-deep);
+  font-weight: 500;
+}
+
+.cal-legend {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 14px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+.cal-legend i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+.cal-legend .dot-party { background: var(--accent); }
+.cal-legend .dot-birth { border: 1.5px dashed var(--accent); }
+
+.dday-line {
+  margin: 26px 0 0;
+  font-family: "Gowun Batang", Georgia, serif;
+  font-size: 16px;
+  color: var(--ink);
+}
+
+.dday-line strong {
+  color: var(--accent-deep);
+  font-weight: 700;
+}
+
+/* 4. Album */
+.album-wrap {
+  min-width: 0;
+}
+
+.album-track {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 4px 28px 12px;
+  margin: 0 -28px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.album-track::-webkit-scrollbar { display: none; }
+
+.album-card {
+  flex: 0 0 78%;
+  aspect-ratio: 3 / 4;
+  border-radius: 14px;
+  background: var(--sheet-soft);
+  border: 1px solid var(--line);
+  scroll-snap-align: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  padding: 0;
+}
+
+.album-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.album-count {
+  font-size: 13px;
+  color: var(--accent-deep);
+  margin: 8px 0 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.album-caption {
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin: 6px 0 0;
+}
+
+/* 5. Venue & Map */
+.venue-name {
+  font-family: "Gowun Batang", Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.venue-addr {
+  font-size: 14.5px;
+  color: var(--ink-sub);
+  margin: 0 0 6px;
+}
+
+.venue-tel {
+  display: inline-block;
+  font-size: 14.5px;
+  color: var(--accent-deep);
+  text-decoration: none;
+  margin: 0 0 20px;
+  padding: 4px 8px;
+}
+
+.map-frame {
+  width: 100%;
+  height: 240px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--sheet-soft);
+  display: block;
+}
+
+.map-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: var(--sheet-soft);
+  color: var(--ink);
+  transition: transform 0.12s ease, background 0.15s ease;
+}
+
+.btn:active { transform: scale(0.98); }
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fffdfc;
+}
+
+.btn-wide {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.venue-tip {
+  margin: 18px 0 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--sheet-soft);
+  font-size: 13.5px;
+  color: var(--ink-sub);
+  text-align: left;
+  line-height: 1.65;
+}
+
+/* 6. Account Accordion */
+.acc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+.acc-item {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--sheet);
+}
+
+.acc-head {
+  width: 100%;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18px;
+  border: 0;
+  background: var(--sheet-soft);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.acc-head .chev {
+  transition: transform 0.2s ease;
+  color: var(--ink-muted);
+}
+
+.acc-item.open .acc-head .chev { transform: rotate(180deg); }
+
+.acc-body {
+  display: none;
+  padding: 16px 18px;
+  border-top: 1px solid var(--line);
+  font-size: 14.5px;
+  color: var(--ink-sub);
+}
+
+.acc-item.open .acc-body { display: block; }
+
+.acc-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.copy-btn {
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--sheet);
+  color: var(--ink);
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* 7. Footer */
+.footer-sec {
+  padding: 38px 28px 44px;
+  background: var(--sheet-soft);
+}
+
+.footer-note {
+  font-family: "Gowun Batang", Georgia, serif;
+  font-size: 14px;
+  color: var(--ink-sub);
+  margin: 0 0 16px;
+  line-height: 1.8;
+}
+
+.footer-actions {
+  display: flex;
+  gap: 10px;
+}
+.footer-actions .btn { flex: 1; }
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 16, 14, 0.94);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 200;
+}
+.lightbox.show { display: flex; }
+.lightbox img {
+  max-width: 100%;
+  max-height: 86vh;
+  border-radius: 10px;
+  object-fit: contain;
+}
+.lightbox-close {
+  position: fixed;
+  top: calc(16px + env(safe-area-inset-top));
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255,255,255,0.16);
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  transform: translateX(-50%) translateY(14px);
+  background: var(--ink);
+  color: var(--sheet);
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 99;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <!-- 1. Hero -->
+  <section class="hero">
+    <p class="hero-eyebrow">FIRST BIRTHDAY</p>
+    <h1 class="hero-title">유주의 첫 생일</h1>
+
+    <button type="button" class="hero-photo" data-lightbox="images/hero.jpg" aria-label="대표 사진 크게 보기">
+      <img src="images/hero.jpg" alt="안유주 첫 생일 한복 사진">
+    </button>
+
+    <div class="hero-meta">
+      <p class="hero-parents">
+        <span class="role">아빠</span>안태환
+        <span class="heart" aria-hidden="true">♥</span>
+        <span class="role">엄마</span>김선지
+      </p>
+      <p class="hero-date">2027년 02월 13일 토요일 오후 5시</p>
+      <p class="hero-place">여수 마리나뷔페</p>
+    </div>
+  </section>
+
+  <!-- 2. Greeting + Family Photo -->
+  <section>
+    <p class="sec-title">초대합니다</p>
+    <div class="divider-leaf" aria-hidden="true">
+      <svg width="18" height="12" viewBox="0 0 18 12" fill="none">
+        <path d="M9 11C9 11 1.5 6.8 1.5 3.4C1.5 1.8 2.8 0.8 4.4 0.8C6 0.8 7.5 1.8 9 3.6C10.5 1.8 12 0.8 13.6 0.8C15.2 0.8 16.5 1.8 16.5 3.4C16.5 6.8 9 11 9 11Z" fill="currentColor" fill-opacity="0.7"/>
+      </svg>
+    </div>
+    <p class="greeting-text">유주가 태어난 지 벌써 일 년이 됐어요.
+
+서툴지만 행복했던 시간 속에서
+유주는 건강하고 밝게 자랐습니다.
+
+귀한 걸음 하셔서
+유주의 첫 생일을 함께 축하해 주세요.</p>
+
+    <div class="parent-contacts">
+      <div class="contact-row">
+        <div class="contact-name"><span>아빠</span>안태환</div>
+        <div class="contact-links">
+          <a class="contact-tel" href="tel:01063746735">010-6374-6735</a>
+        </div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-name"><span>엄마</span>김선지</div>
+        <div class="contact-links">
+          <a class="contact-tel" href="tel:01046547134">010-4654-7134</a>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" class="family-frame" data-lightbox="images/family.jpg" aria-label="가족사진 크게 보기">
+      <img src="images/family.jpg" alt="안태환 김선지 안유주 가족사진">
+    </button>
+  </section>
+
+  <!-- 3. Calendar -->
+  <section>
+    <p class="cal-month">2월</p>
+    <p class="cal-sub">2027년 02월 13일 토요일 오후 5시 · 여수 마리나뷔페</p>
+
+    <table class="cal-grid" aria-label="2027년 2월 달력">
+      <thead>
+        <tr>
+          <th class="sun">일</th>
+          <th>월</th>
+          <th>화</th>
+          <th>수</th>
+          <th>목</th>
+          <th>금</th>
+          <th class="sat">토</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td class="sat">6</td></tr>
+        <tr><td class="sun">7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td class="d-day"><span>13</span></td></tr>
+        <tr><td class="b-day"><span>14</span></td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td class="sat">20</td></tr>
+        <tr><td class="sun">21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td class="sat">27</td></tr>
+        <tr><td class="sun">28</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+
+    <div class="cal-legend">
+      <span><i class="dot-party"></i>돌잔치 (2/13)</span>
+      <span><i class="dot-birth"></i>유주 생일 (2/14)</span>
+    </div>
+
+    <p class="dday-line" id="ddayLine">유주의 생일 파티까지 계산 중…</p>
+  </section>
+
+  <!-- 4. Album -->
+  <section class="album-wrap">
+    <p class="sec-sub">ALBUM</p>
+    <p class="sec-title">유주의 일 년</p>
+    <div class="album-track" id="albumTrack">
+      <button type="button" class="album-card" data-lightbox="images/album03.jpg"><img src="images/album03.jpg" alt="유주 병풍 앞 활짝 웃는 모습"></button>
+      <button type="button" class="album-card" data-lightbox="images/album02.jpg"><img src="images/album02.jpg" alt="유주 활짝 웃는 모습"></button>
+      <button type="button" class="album-card" data-lightbox="images/album04.jpg"><img src="images/album04.jpg" alt="유주 손 인사"></button>
+      <button type="button" class="album-card" data-lightbox="images/album05.jpg"><img src="images/album05.jpg" alt="유주 옆모습 손 인사"></button>
+      <button type="button" class="album-card" data-lightbox="images/album06.jpg"><img src="images/album06.jpg" alt="유주 한복 귀여운 포즈"></button>
+      <button type="button" class="album-card" data-lightbox="images/album07.jpg"><img src="images/album07.jpg" alt="유주 조바위 뒷모습"></button>
+      <button type="button" class="album-card" data-lightbox="images/album01.jpg"><img src="images/album01.jpg" alt="유주 첫돌 떡"></button>
+      <button type="button" class="album-card" data-lightbox="images/album08.jpg"><img src="images/album08.jpg" alt="유주 화관과 비눗방울"></button>
+      <button type="button" class="album-card" data-lightbox="images/album12.jpg"><img src="images/album12.jpg" alt="유주 창가 딸기 옆모습"></button>
+      <button type="button" class="album-card" data-lightbox="images/album13.jpg"><img src="images/album13.jpg" alt="유주 창가 욕조 딸기"></button>
+      <button type="button" class="album-card" data-lightbox="images/album09.jpg"><img src="images/album09.jpg" alt="유주 딸기 들고 정면"></button>
+      <button type="button" class="album-card" data-lightbox="images/album10.jpg"><img src="images/album10.jpg" alt="유주 딸기 들고 옆모습"></button>
+      <button type="button" class="album-card" data-lightbox="images/album11.jpg"><img src="images/album11.jpg" alt="유주 꽃물 족욕"></button>
+    </div>
+    <p class="album-count" id="albumCount">1 / 13</p>
+    <p class="album-caption">옆으로 밀어서 보기 · 사진을 누르면 크게 볼 수 있어요</p>
+  </section>
+
+  <!-- 5. Location -->
+  <section>
+    <p class="sec-title">오시는 길</p>
+    <p class="venue-name">여수 마리나뷔페</p>
+    <p class="venue-addr">전남 여수시 선소로 25 (학동 182-11)</p>
+    <a class="venue-tel" href="tel:0616866900">061-686-6900</a>
+
+    <iframe
+      class="map-frame"
+      src="https://maps.google.com/maps?q=34.756746,127.664424&z=16&output=embed"
+      title="여수 마리나뷔페 위치"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+
+    <div class="map-links">
+      <a class="btn" href="https://map.kakao.com/link/map/%EC%97%AC%EC%88%98%20%EB%A7%88%EB%A6%AC%EB%82%98%EB%B7%94%ED%8E%98,34.756746,127.664424" target="_blank" rel="noopener">카카오맵</a>
+      <a class="btn" href="https://map.naver.com/p/search/%EC%97%AC%EC%88%98%20%EB%A7%88%EB%A6%AC%EB%82%98%EB%B7%94%ED%8E%98" target="_blank" rel="noopener">네이버지도</a>
+      <a class="btn" href="https://maps.google.com/?cid=835907697215798971" target="_blank" rel="noopener">구글지도</a>
+    </div>
+    <button type="button" class="btn btn-wide" id="copyAddrBtn">주소 복사하기</button>
+
+    <div class="venue-tip">
+      <strong>방문 안내</strong><br>
+      설 연휴(2/6~9) 바로 다음 주 토요일이라 귀성·나들이 차량이 있을 수 있어요. 여유 있게 출발하시면 편해요.
+    </div>
+  </section>
+
+  <!-- 6. Gift Accounts -->
+  <section>
+    <p class="sec-title">마음을 전하는 곳</p>
+    <div class="acc-list">
+      <div class="acc-item" id="accDad">
+        <button type="button" class="acc-head" data-acc="accDad">
+          <span>아빠 계좌번호</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-row">
+            <div>
+              <div style="font-weight:500;color:var(--ink);">농협 629-02-577022</div>
+              <div style="font-size:13px;color:var(--ink-muted);">안태환</div>
+            </div>
+            <button type="button" class="copy-btn" data-copy="농협 629-02-577022">복사</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="accMom">
+        <button type="button" class="acc-head" data-acc="accMom">
+          <span>엄마 계좌번호</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-row">
+            <div>
+              <div style="font-weight:500;color:var(--ink);">국민 96643-7134-33</div>
+              <div style="font-size:13px;color:var(--ink-muted);">김선지</div>
+            </div>
+            <button type="button" class="copy-btn" data-copy="국민 96643-7134-33">복사</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Footer -->
+  <section class="footer-sec">
+    <p class="footer-note">
+      참석 여부는 편하게 문자나 전화로 알려 주세요.<br>
+      안태환 · 김선지 드림
+    </p>
+    <div class="footer-actions">
+      <a class="btn" href="sms:01063746735">아빠께 문자</a>
+      <a class="btn" href="sms:01046547134">엄마께 문자</a>
+    </div>
+  </section>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="닫기">×</button>
+  <img id="lightboxImg" alt="확대 사진">
+</div>
+
+<script>
+(function() {
+  const toastEl = document.getElementById("toast");
+  let toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1800);
+  }
+
+  function copyText(text, okMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => showToast(okMsg)).catch(() => fallbackCopy(text, okMsg));
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+
+  function fallbackCopy(text, okMsg) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); showToast(okMsg); } catch (e) { showToast(text); }
+    document.body.removeChild(ta);
+  }
+
+  function updateDday() {
+    const target = new Date("2027-02-13T00:00:00+09:00");
+    const now = new Date();
+    const seoulStr = now.toLocaleDateString("en-CA", { timeZone: "Asia/Seoul" });
+    const today = new Date(seoulStr + "T00:00:00+09:00");
+    const diff = Math.round((target - today) / 86400000);
+    const el = document.getElementById("ddayLine");
+    if (diff > 0) {
+      el.innerHTML = '유주의 생일 파티 <strong>' + diff + '일 전</strong>';
+    } else if (diff === 0) {
+      el.innerHTML = '오늘이 바로 <strong>유주의 첫 생일 파티</strong>예요!';
+    } else {
+      el.innerHTML = '함께 축하해 주셔서 감사합니다';
+    }
+  }
+  updateDday();
+
+  // Album counter
+  const albumTrack = document.getElementById("albumTrack");
+  const albumCount = document.getElementById("albumCount");
+  const albumCards = Array.from(albumTrack.querySelectorAll(".album-card"));
+
+  albumTrack.addEventListener("scroll", () => {
+    const center = albumTrack.scrollLeft + albumTrack.clientWidth / 2;
+    let best = 0, bestDist = Infinity;
+    albumCards.forEach((c, i) => {
+      const cCenter = c.offsetLeft + c.offsetWidth / 2;
+      const d = Math.abs(cCenter - center);
+      if (d < bestDist) { bestDist = d; best = i; }
+    });
+    albumCount.textContent = (best + 1) + " / " + albumCards.length;
+  }, { passive: true });
+
+  // Lightbox
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightboxImg");
+  document.querySelectorAll("[data-lightbox]").forEach(el => {
+    el.addEventListener("click", () => {
+      lightboxImg.src = el.getAttribute("data-lightbox");
+      lightbox.classList.add("show");
+    });
+  });
+  function closeLightbox() { lightbox.classList.remove("show"); }
+  document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+  lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
+
+  // Copy address
+  document.getElementById("copyAddrBtn").addEventListener("click", () => {
+    copyText("전남 여수시 선소로 25 마리나뷔페", "주소를 복사했어요");
+  });
+
+  // Accordion
+  document.querySelectorAll("[data-acc]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.getElementById(btn.getAttribute("data-acc")).classList.toggle("open");
+    });
+  });
+
+  // Copy bank account
+  document.querySelectorAll(".copy-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      copyText(btn.getAttribute("data-copy"), "계좌번호를 복사했어요");
+    });
+  });
+})();
+</script>
+</body>
+</html>
